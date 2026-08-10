@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+    /* Paleta Estilo Hotelería Boutique (Warm Luxury) */
+    --andino-primary: #111827;       /* Azul Noche Profundo / Slate */
+    --andino-sidebar: #1A2232;       /* Fondo Sidebar Elegante */
+    --andino-gold: #C5A059;          /* Dorado Champagne (Acento Lujo) */
+    --andino-gold-hover: #B08C46;    /* Dorado Oscuro */
+    --andino-bg: #F9FAFB;            /* Beige Soft / Blanco Cálido */
+    --andino-card-bg: #FFFFFF;       /* Blanco Puro */
+    --andino-text-main: #1F2937;     /* Gris Oscuro Contraste */
+    --andino-text-muted: #6B7280;    /* Gris Medio */
+    --andino-sidebar-width: 260px;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--andino-bg);
+    color: var(--andino-text-main);
+    overflow-x: hidden;
+}
+
+/* --- Sobrescribir Colores Principales de Bootstrap --- */
+.btn-primary {
+    background-color: var(--andino-gold) !important;
+    border-color: var(--andino-gold) !important;
+    color: #FFFFFF !important;
+    font-weight: 600;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--andino-gold-hover) !important;
+    border-color: var(--andino-gold-hover) !important;
+}
+
+.btn-outline-primary {
+    color: var(--andino-gold) !important;
+    border-color: var(--andino-gold) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--andino-gold) !important;
+    color: #FFFFFF !important;
+}
+
+.text-primary {
+    color: var(--andino-gold) !important;
+}
+
+.bg-primary {
+    background-color: var(--andino-gold) !important;
+}
+
+.badge.bg-primary {
+    background-color: rgba(197, 160, 89, 0.15) !important;
+    color: #8C6D2D !important;
+    border: 1px solid rgba(197, 160, 89, 0.3);
+}
+
+/* --- Pantalla de Login --- */
+.login-body {
+    background: radial-gradient(circle at center, #1E293B 0%, #0F172A 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    border: 1px solid rgba(197, 160, 89, 0.2);
+    border-radius: 1.25rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+    background: #FFFFFF;
+}
+
+/* --- Sidebar & Navegación --- */
+#wrapper {
+    display: flex;
+    width: 100%;
+}
+
+#sidebar {
+    min-width: var(--andino-sidebar-width);
+    max-width: var(--andino-sidebar-width);
+    background-color: var(--andino-sidebar);
+    min-height: 100vh;
+    transition: all 0.3s ease;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+#sidebar .sidebar-header {
+    padding: 1.75rem 1.25rem;
+    background-color: rgba(0, 0, 0, 0.25);
+    border-bottom: 1px solid rgba(197, 160, 89, 0.15);
+}
+
+#sidebar ul.components {
+    padding: 1.25rem 0;
+}
+
+#sidebar ul li a {
+    padding: 0.9rem 1.5rem;
+    font-size: 0.92rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    color: #9CA3AF;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border-left: 3px solid transparent;
+}
+
+#sidebar ul li a:hover {
+    color: #F3F4F6;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+#sidebar ul li a.active {
+    color: #FFFFFF;
+    background-color: rgba(197, 160, 89, 0.12);
+    border-left-color: var(--andino-gold);
+    font-weight: 600;
+}
+
+#sidebar ul li a i {
+    margin-right: 0.85rem;
+    font-size: 1.15rem;
+}
+
+#content {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--andino-bg);
+}
+
+/* --- Tarjetas & Elementos UI --- */
+.card-custom {
+    border: 1px solid rgba(229, 231, 235, 0.8);
+    border-radius: 1rem;
+    background-color: var(--andino-card-bg);
+    box-shadow: 0 4px 15px -3px rgba(0, 0, 0, 0.03), 0 2px 6px -2px rgba(0, 0, 0, 0.02);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.06);
+}
+
+.icon-shape {
+    width: 50px;
+    height: 50px;
+    border-radius: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+/* Custom Icon Colors para Dashboard */
+.icon-shape.bg-primary {
+    background-color: rgba(197, 160, 89, 0.15) !important;
+    color: var(--andino-gold) !important;
+}
+
+.icon-shape.bg-info {
+    background-color: rgba(30, 41, 59, 0.1) !important;
+    color: #1E293B !important;
+}
+
+/* --- Tablas --- */
+.table th {
+    background-color: #F8FAFC;
+    color: #4B5563;
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.table td {
+    padding: 1rem 0.75rem;
+    color: var(--andino-text-main);
+    border-bottom: 1px solid #F3F4F6;
+}
+
+/* --- Form Inputs con Estilo Premium --- */
+.form-control, .form-select {
+    border-radius: 0.6rem;
+    border: 1px solid #D1D5DB;
+    padding: 0.65rem 0.9rem;
+    font-size: 0.92rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--andino-gold);
+    box-shadow: 0 0 0 0.25rem rgba(197, 160, 89, 0.2);
+}
